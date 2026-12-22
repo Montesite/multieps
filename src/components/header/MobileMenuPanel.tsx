@@ -55,7 +55,7 @@ const MobileMenuPanel = ({ isMenuOpen, onClose, menuItems }: MobileMenuPanelProp
             className="text-xl text-primary hover:text-primary/80 font-medium block py-2
                        transition-all duration-200 hover:translate-x-1 hover:scale-[1.02]"
           >
-            (00) 99999-9999
+            (42) 99837-0067
           </a>
         </div>
       </nav>
