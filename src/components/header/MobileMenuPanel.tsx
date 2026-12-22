@@ -51,7 +51,7 @@ const MobileMenuPanel = ({ isMenuOpen, onClose, menuItems }: MobileMenuPanelProp
         <div className="mt-12 pt-8 border-t border-gray-100">
           <p className="text-md text-gray-500 mb-3">Entre em contato conosco</p>
           <a 
-            href="tel:+5500999999999" 
+            href="tel:+5542998370067" 
             className="text-xl text-primary hover:text-primary/80 font-medium block py-2
                        transition-all duration-200 hover:translate-x-1 hover:scale-[1.02]"
           >
